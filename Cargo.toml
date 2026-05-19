@@ -1,0 +1,14 @@
+[package]
+name = "roxel"
+version = "0.1.0"
+edition = "2024"
+authors = ["Iskander 'Iskaa303' Madikan"]
+license-file = "LICENSE"
+readme = "README.md"
+
+[dependencies]
+eyre = "0.6.12"
+log = "0.4.29"
+pollster = "0.4.0"
+wgpu = "29.0.3"
+winit = { version = "0.30.13", features = ["android-native-activity"] }

@@ -1,0 +1,1 @@
+General purpose nD (1D, 2D, 3D, ...) graphics library for ANY platform.
